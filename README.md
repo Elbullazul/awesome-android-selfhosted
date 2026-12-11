@@ -140,6 +140,7 @@ If the developer publishes APK builds, a link to the releases tab of their repos
   - FBReader ⚠️ ([F-Droid](https://f-droid.org/en/packages/org.geometerplus.zlibrary.ui.android), [Play Store](https://play.google.com/store/apps/details?id=org.geometerplus.zlibrary.ui.android), [Source](https://github.com/geometer/FBReaderJ))
   - Librera Pro ([F-Droid](https://f-droid.org/en/packages/com.foobnix.pro.pdf.reader/), [Play Store](https://play.google.com/store/apps/details?id=com.foobnix.pro.pdf.reader), [GitHub](https://github.com/foobnix/LibreraReader/releases))
   - KOReader ([F-Droid](https://f-droid.org/en/packages/org.koreader.launcher.fdroid), [GitHub](https://github.com/koreader/koreader/releases))
+  - OPDS Reader ([Play Store](https://play.google.com/store/apps/details?id=ru.grimsel.opdsreader.play), [GitHub](https://github.com/Grimsel1/opds-reader/releases))
 
 ## Fediverse clients
 > Additional resources
@@ -247,7 +248,9 @@ If the developer publishes APK builds, a link to the releases tab of their repos
 
 ## Media streaming
 - Audioserve: audioserve ([IzzyOnDroid](https://apt.izzysoft.de/fdroid/index/apk/eu.zderadicka.audioserve))
-- Audiobookshelf: ⭐️ Audiobookshelf ([Play Store](https://play.google.com/store/apps/details?id=com.audiobookshelf.app), [GitHub](https://github.com/advplyr/audiobookshelf-app/releases/))
+- Audiobookshelf:
+  - ⭐️ Audiobookshelf ([Play Store](https://play.google.com/store/apps/details?id=com.audiobookshelf.app), [GitHub](https://github.com/advplyr/audiobookshelf-app/releases/))
+  - OPDS Reader ([Play Store](https://play.google.com/store/apps/details?id=ru.grimsel.opdsreader.play), [GitHub](https://github.com/Grimsel1/opds-reader/releases))
 - Ampache:
   - Amdroid ⚠️ ([F-Droid](https://f-droid.org/en/packages/com.sound.ampache))
   - Power Ampache ⚠️ ([F-Droid](https://f-droid.org/en/packages/com.antoniotari.reactiveampacheapp))
